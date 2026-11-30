@@ -1,0 +1,21 @@
+order_id,customer_id,order_date,product,quantity,unit_price,order_status,customer_name,email,city,state
+O1001,C001,2026-11-01,Laptop,1,65000,Delivered,Rahul Sharma,rahul.sharma@example.com,Pune,Maharashtra
+O1002,C002,2026-11-02,Wireless Mouse,2,850,Delivered,Priya Patil,priya.patil@example.com,Nashik,Maharashtra
+O1003,C003,2026-11-03,Keyboard,1,2200,Shipped,Amit Verma,amit.verma@example.com,Mumbai,Maharashtra
+O1004,C001,2026-11-04,Monitor,1,12500,Delivered,Rahul Sharma,rahul.sharma@example.com,Pune,Maharashtra
+O1005,C004,2026-11-05,USB-C Hub,1,1800,Processing,Sneha Joshi,sneha.joshi@example.com,Nagpur,Maharashtra
+O1006,C005,2026-11-06,SSD 1TB,1,7200,Delivered,Karan Mehta,karan.mehta@example.com,Ahmedabad,Gujarat
+O1007,C006,2026-11-07,Headphones,1,3200,Shipped,Neha Kulkarni,neha.kulkarni@example.com,Bengaluru,Karnataka
+O1008,C007,2026-11-08,Webcam,1,2600,Processing,Rohan Desai,rohan.desai@example.com,Surat,Gujarat
+O1009,C008,2026-11-09,Laptop Stand,2,1400,Delivered,Ananya Rao,ananya.rao@example.com,Hyderabad,Telangana
+O1010,C009,2026-11-10,Mechanical Keyboard,1,4800,Cancelled,Vikram Singh,vikram.singh@example.com,Jaipur,Rajasthan
+O1011,C010,2026-11-11,Power Bank,1,2100,Delivered,Isha Nair,isha.nair@example.com,Kochi,Kerala
+O1012,C002,2026-11-12,Phone Charger,2,750,Shipped,Priya Patil,priya.patil@example.com,Nashik,Maharashtra
+O1013,C003,2026-11-13,External HDD,1,5400,Processing,Amit Verma,amit.verma@example.com,Mumbai,Maharashtra
+O1014,C004,2026-11-14,Bluetooth Speaker,1,2900,Delivered,Sneha Joshi,sneha.joshi@example.com,Nagpur,Maharashtra
+O1015,C005,2026-11-15,USB Flash Drive,3,600,Delivered,Karan Mehta,karan.mehta@example.com,Ahmedabad,Gujarat
+O1016,C006,2026-11-16,Tablet,1,24000,Shipped,Neha Kulkarni,neha.kulkarni@example.com,Bengaluru,Karnataka
+O1017,C007,2026-11-17,Router,1,3600,Processing,Rohan Desai,rohan.desai@example.com,Surat,Gujarat
+O1018,C008,2026-11-18,Smart Watch,1,5800,Delivered,Ananya Rao,ananya.rao@example.com,Hyderabad,Telangana
+O1019,C009,2026-11-19,HDMI Cable,2,450,Delivered,Vikram Singh,vikram.singh@example.com,Jaipur,Rajasthan
+O1020,C010,2026-11-20,Gaming Mouse,1,1900,Shipped,Isha Nair,isha.nair@example.com,Kochi,Kerala

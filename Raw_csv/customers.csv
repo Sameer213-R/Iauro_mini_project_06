@@ -1,0 +1,11 @@
+customer_id,customer_name,email,city,state
+C001,Rahul Sharma,rahul.sharma@example.com,Pune,Maharashtra
+C002,Priya Patil,priya.patil@example.com,Nashik,Maharashtra
+C003,Amit Verma,amit.verma@example.com,Mumbai,Maharashtra
+C004,Sneha Joshi,sneha.joshi@example.com,Nagpur,Maharashtra
+C005,Karan Mehta,karan.mehta@example.com,Ahmedabad,Gujarat
+C006,Neha Kulkarni,neha.kulkarni@example.com,Bengaluru,Karnataka
+C007,Rohan Desai,rohan.desai@example.com,Surat,Gujarat
+C008,Ananya Rao,ananya.rao@example.com,Hyderabad,Telangana
+C009,Vikram Singh,vikram.singh@example.com,Jaipur,Rajasthan
+C010,Isha Nair,isha.nair@example.com,Kochi,Kerala

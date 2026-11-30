@@ -1,0 +1,21 @@
+order_id,customer_id,order_date,product,quantity,unit_price,order_status
+O1001,C001,2026-11-01,Laptop,1,65000,Delivered
+O1002,C002,2026-11-02,Wireless Mouse,2,850,Delivered
+O1003,C003,2026-11-03,Keyboard,1,2200,Shipped
+O1004,C001,2026-11-04,Monitor,1,12500,Delivered
+O1005,C004,2026-11-05,USB-C Hub,1,1800,Processing
+O1006,C005,2026-11-06,SSD 1TB,1,7200,Delivered
+O1007,C006,2026-11-07,Headphones,1,3200,Shipped
+O1008,C007,2026-11-08,Webcam,1,2600,Processing
+O1009,C008,2026-11-09,Laptop Stand,2,1400,Delivered
+O1010,C009,2026-11-10,Mechanical Keyboard,1,4800,Cancelled
+O1011,C010,2026-11-11,Power Bank,1,2100,Delivered
+O1012,C002,2026-11-12,Phone Charger,2,750,Shipped
+O1013,C003,2026-11-13,External HDD,1,5400,Processing
+O1014,C004,2026-11-14,Bluetooth Speaker,1,2900,Delivered
+O1015,C005,2026-11-15,USB Flash Drive,3,600,Delivered
+O1016,C006,2026-11-16,Tablet,1,24000,Shipped
+O1017,C007,2026-11-17,Router,1,3600,Processing
+O1018,C008,2026-11-18,Smart Watch,1,5800,Delivered
+O1019,C009,2026-11-19,HDMI Cable,2,450,Delivered
+O1020,C010,2026-11-20,Gaming Mouse,1,1900,Shipped
